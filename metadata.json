@@ -1,0 +1,6 @@
+{
+  "name": "Apex Perps",
+  "description": "Consola determinista de telemetría de mercado y simulación PAPER basada en barreras de liquidez, escudo Toxic Flow y datos públicos en tiempo real de Hyperliquid Mainnet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

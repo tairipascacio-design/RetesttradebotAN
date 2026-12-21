@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Apex Perps</string>
+    <string name="tab_telemetry">Telemetría</string>
+    <string name="tab_audit">Auditoría</string>
+    <string name="tab_controls">Parámetros</string>
+    <string name="tab_session">Estado</string>
+    <string name="kill_switch">KILL SWITCH</string>
+    <string name="reactivate_engine">Reactivar Motor</string>
+    <string name="hero_title">THE WORLD IS YOURS</string>
+    <string name="hero_subtitle">Barreras de liquidez, dinero nuevo en tiempo real, escudo contra flujo tóxico y caja registradora en cada cierre ganador.</string>
+    <string name="hero_kicker">Hyperliquid Mainnet · Datos Públicos · Simulación PAPER</string>
+    <string name="audio_on">Audio Maquinita: ON</string>
+    <string name="audio_off">Audio Maquinita: OFF</string>
+    <string name="test_chaching">Probar Cachín ($)</string>
+    <string name="test_maquinita">Probar Maquinita</string>
+    <string name="watermark">tug777</string>
+</resources>
